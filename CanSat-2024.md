@@ -2,13 +2,13 @@ These are the PCB designs for CanSat 2024, a total of 5 revisions were made in d
 
 Link to competition page: [CanSat competition](https://www.cansatcompetition.com/index.html)
 
-Design 1- This was a drastic improvement from the computer I made for 2023. This was designed in such a way that we only needed to connect battries and the main switch, battery charging, and power distribution components like buck convertors were integrated in the design itself. Unlike last year, where we had to remove the battry for charging and buck convertors were placed externally, this had it all on board. The battery which we were using are 2x NCR18650B cells connected in series. This time noise reducing capacitors were also added.
+Design 1- This was a drastic improvement from the computer I made for 2023. This was designed in such a way that we only needed to connect battries and the main switch, battery charging, and power distribution components like buck convertors were integrated in the design itself. Unlike last year, where we had to remove the battery for charging and buck convertors were placed externally, this had it all on board. The battery which we were using are 2x NCR18650B cells connected in series. This time noise reducing capacitors were also added.
 
-Design 2- Overall idea remained the same as design - 1 some improvements were made in connectors which made it more user-friendly, and overvoltage protection for the microcontroller as also added without which the controller kept on getting burned due to voltage rising above 3.3V as the pins were 3.3v tolerant. <br /> PS. The GPS sensor was changed to Adafruit Ultimate Breakout 
+Design 2- The overall idea remained the same as design - 1 some improvements were made in connectors which made it more user-friendly, and overvoltage protection for the microcontroller was also added without which the controller kept on getting burned due to voltage rising above 3.3V as the pins were 3.3v tolerant. <br /> PS. The GPS sensor was changed to Adafruit Ultimate Breakout 
 
 This time I took care of trace width as per the current requirement for various components on board the flight computer which can be seen on design files.
 
-NOTE: Board is a circle of diameter 126 mm
+NOTE: Board is a circle of diameter 126 mm with 20 mm diameter hole in center
 <br />
 <br />
 <br />

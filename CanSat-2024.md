@@ -28,6 +28,10 @@ This is the overall schematic, this time the space provided was big enough to fi
 ![Layout_BOTTOM_D1](https://github.com/UMANGTEK/PCB_Designs/blob/main/CanSat2024/Design_1/Layout_BOTTOM%20Layer.png)
 
 A lot of the libraries for the design were made by me, for example the libraries for MINI-360 buck convertor, XT30 & MT60 connectors aren't available on the internet easily at the time of this project, hence were made by me.
+
+Design Files: 
+[Schematic](https://github.com/UMANGTEK/PCB_Designs/blob/main/CanSat2024/Design_1/PCB-2.0_v16.sch)
+[Layout](https://github.com/UMANGTEK/PCB_Designs/blob/main/CanSat2024/Design_1/PCB-2.0%20v40.brd)
 <br />
 <br />
 <br />
@@ -47,3 +51,7 @@ A lot of the libraries for the design were made by me, for example the libraries
 ![Layout TOP lYer D2](https://github.com/UMANGTEK/PCB_Designs/blob/main/CanSat2024/Design_2/Layout_Top%20Layer.png)
 
 ![Layout Bottom layer D2](https://github.com/UMANGTEK/PCB_Designs/blob/main/CanSat2024/Design_2/Layout_Bottom%20Layer.png)
+
+Design Files: 
+[Schematic](https://github.com/UMANGTEK/PCB_Designs/blob/main/CanSat2024/Design_2/PCB%205.0%20_%202024%20v29.sch)
+[Layout](https://github.com/UMANGTEK/PCB_Designs/blob/main/CanSat2024/Design_2/PCB_5.0___2024_v51.brd)

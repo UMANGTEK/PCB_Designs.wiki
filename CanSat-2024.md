@@ -7,6 +7,8 @@ Design 1- This was a drastic improvement from the computer I made for 2023. This
 Design 2- Overall idea remained the same as design - 1 some improvements were made in connectors which made it more user-friendly, and overvoltage protection for the microcontroller as also added without which the controller kept on getting burned due to voltage rising above 3.3V as the pins were 3.3v tolerant. <br /> PS. The GPS sensor was changed to Adafruit Ultimate Breakout 
 
 This time I took care of trace width as per the current requirement for various components on board the flight computer which can be seen on design files.
+
+NOTE: Board was a circle of diameter 126 mm
 <br />
 <br />
 <br />

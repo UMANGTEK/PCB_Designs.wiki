@@ -1,1 +1,0 @@
-![a](https://github.com/UMANGTEK/PCB_Designs/blob/main/CanSat2024/Design_1/Schematic_Microcontroller.png)

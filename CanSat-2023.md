@@ -10,6 +10,8 @@ My objective while designing this PCB was to keep microcontrollers, actuators an
 
 All the sensors used in the computer were pre-fabricated, hence I did not consider the impedance while designing and working with the default parameters. I had started working on this PCB by the end of 1-1 and wasn't aware with the importance of trace width and kept an arbitrary value of 0.5 mm for all connections.
 
+NOTE: Board is rectangle of size 76 x 74 mm
+
 Both the PCBs are a 2 - Layered PCB, designed on the free version of EAGLE software.
 
 PART-1:

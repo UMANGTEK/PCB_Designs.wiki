@@ -8,7 +8,7 @@ Design 2- Overall idea remained the same as design - 1 some improvements were ma
 
 This time I took care of trace width as per the current requirement for various components on board the flight computer which can be seen on design files.
 
-NOTE: Board was a circle of diameter 126 mm
+NOTE: Board is a circle of diameter 126 mm
 <br />
 <br />
 <br />

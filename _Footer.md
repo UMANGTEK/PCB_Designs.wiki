@@ -1,1 +1,0 @@
-![a]("C:\Users\umang\Resume\PCB_Designs\CanSat2024\Design_1\Layout_BOTTOM Layer.png")

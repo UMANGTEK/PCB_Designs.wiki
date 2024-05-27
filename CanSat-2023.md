@@ -21,3 +21,15 @@ PART-1:
 Design Files:
 [Schematic](https://github.com/UMANGTEK/PCB_Designs/blob/main/CanSat2023/2PCB-Part1/2PCB-Part1.sch)
 [Layout](https://github.com/UMANGTEK/PCB_Designs/blob/main/CanSat2023/2PCB-Part1/2PCB-Part1.brd)
+
+Part-2:
+
+![Schematic_Part2_2023](https://github.com/UMANGTEK/PCB_Designs/blob/main/CanSat2023/2PCB-Part2/Schematic_Part2.png)
+
+![Layout_1st Layer(TOP)_Part2](https://github.com/UMANGTEK/PCB_Designs/blob/main/CanSat2023/2PCB-Part2/Layout_Layer1%20(Top).png)
+
+![Layout_Layer16 (Bottom)_Part2](https://github.com/UMANGTEK/PCB_Designs/blob/main/CanSat2023/2PCB-Part2/Layout_Layer16%20(Bottom).png)
+
+Design Files:
+[Schematic](https://github.com/UMANGTEK/PCB_Designs/blob/main/CanSat2023/2PCB-Part2/2PCB-Part2.sch)
+[Layout](https://github.com/UMANGTEK/PCB_Designs/blob/main/CanSat2023/2PCB-Part2/2PCB-Part2.brd)

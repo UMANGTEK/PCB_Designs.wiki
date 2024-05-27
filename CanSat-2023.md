@@ -1,5 +1,7 @@
 This PCB was designed for the CANSAT competition 2023. This is my first ever design of PCB which is completely designed by me me and was used on the actual cansat during launch. Due to size restrictions the computer was divided into two parts:
 
+Link to competetion page: [CanSat Competetion](https://www.cansatcompetition.com/index.html)
+
 PART 1 - Consists of microcontroller, actuators, and pins for power supply for the whole flight computer.
 
 PART 2 - Consists of sensors operating through I2C and UART, some actuators which could fit in part 1 has also been added .
